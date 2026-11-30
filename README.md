@@ -1,46 +1,52 @@
 # Ope Ajayi
 
-**Creative & Brand Direction · Product Design · Architectural Design**
+## Experience Design Architect.
 
-I am a multidisciplinary designer and founder of Lintel & Loft, working across brand strategy, visual identity, digital experiences and the built environment. I also explore creative technology, developing tools that simplify everyday workflows for designers.
+**I design how people experience brands, products and spaces.**
 
-Based in Lagos, Nigeria · Working globally
+Creative & Brand Director / Product Designer / Architectural Designer / Founder, Lintel & Loft
 
-[Portfolio & professional links](https://linktr.ee/iamopekan) · [Contact](mailto:ope.danielajayi@gmail.com)
+My background in architecture shapes the way I approach design. I think in systems, question conventions and care as much about how an experience works as how it looks. My practice spans brand strategy, digital products and the built environment.
 
-## Areas of expertise
+I build tools for designers, too. When a workflow frustrates me, I see an opportunity to redesign it.
 
-| Discipline | Focus |
+Lagos, Nigeria · Working globally
+
+[Explore my work](https://linktr.ee/iamopekan) · [Get in touch](mailto:ope.danielajayi@gmail.com)
+
+---
+
+## The work I do
+
+| Discipline | Expertise |
 | --- | --- |
-| Brand & creative direction | Brand strategy, positioning, visual identity, art direction, creative systems |
+| Experience design | Human-centred design, experience strategy, systems thinking, design research |
+| Creative & brand direction | Brand strategy, positioning, visual identity, art direction, creative leadership |
 | Digital product design | UX/UI, interaction design, design systems, prototyping, accessibility |
-| Web design | Responsive interfaces, front-end development foundations, WordPress, Shopify, Framer, Webflow |
-| Architecture | Architectural design, spatial planning, interior design, visualisation |
-| Creative technology | Design automation, plugin design, product discovery, AI-assisted prototyping |
+| Architecture & spatial design | Architectural design, spatial planning, interiors, architectural visualisation |
+| Web & creative technology | Responsive web design, design automation, plugin design, AI-assisted prototyping |
 
-## Selected independent product initiatives
+## Building better tools for designers
 
-| Product | Purpose | Stage |
+| Product | What it does | Stage |
 | --- | --- | --- |
-| Griddie | Grid systems for designers working in Illustrator and Figma | Released |
-| Bentie | Bento grid composition and layout tools | Free edition released |
+| Griddie | Grid systems and composition workflows for Illustrator and Figma | Released |
+| Bentie | Bento grid generation and visual composition | Free edition released |
 | Dele IntelliGrid | Intelligent logo construction and geometry guides | In development |
-| Ayo | Typography, colour and accessibility workflows for brand designers | In development |
-| Packie | Logo asset packaging and export workflows | In development |
-| Daybook | Calendar, tasks, reminders and notes | Prototype |
+| Ayo | Typography, colour and accessibility systems for brand designers | In development |
+| Packie | Professional logo asset packaging and export | In development |
+| Daybook | A personal productivity workspace for calendars, tasks and notes | Prototype |
 
-Source repositories for some products are private. This list describes product initiatives rather than publicly available open-source projects.
+These are independent product initiatives. Some source repositories are private; the list is not a catalogue of open-source releases.
 
-## Technical background
+## Design meets engineering
 
-My development studies covered front-end web development, including HTML, CSS and JavaScript foundations, before progressing to introductory back-end development. My current focus is design-led product development, collaborating with engineers and using prototyping and AI-assisted workflows where appropriate.
+I approach technology from a designer's perspective, with an interest in how ideas become functional products. My formal development learning covered HTML, CSS and JavaScript foundations and progressed to introductory back-end development. Today, I work with engineering collaborators and use AI-assisted prototyping to explore and develop design-led products.
 
-## Tools & workflows
+**My toolkit:** Figma, Adobe Illustrator, Adobe Photoshop, WordPress, Shopify, Framer, Webflow and GitHub.
 
-Figma · Adobe Illustrator · Adobe Photoshop · WordPress · Shopify · Framer · Webflow · GitHub
+## Let's build something worth experiencing.
 
-## Connect
+Open to creative direction, experience design, brand strategy, digital product design and creative technology collaborations.
 
-I am open to creative direction, brand design, product design and creative technology collaborations.
-
-[Behance](https://www.behance.com/designhive) · [Instagram](https://www.instagram.com/iamopekan) · [Portfolio & other links](https://linktr.ee/iamopekan)
+[Portfolio & professional links](https://linktr.ee/iamopekan) · [Behance](https://www.behance.com/designhive) · [Instagram](https://www.instagram.com/iamopekan)
